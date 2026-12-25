@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md)
 
+## 2.1.1 — 2026-12-25
+
+- ゲーム本体 v0.34 のベルゼバブ実装に対応
+
 ## 2.1.0 — 2026-11-24
 
 - 追加: 業務日誌 — 任務を足す MOD（LWF Lady Gehenna's Exploits - Mission Pack）の任務を `[MOD] 任務名` で表示

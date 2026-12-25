@@ -35,7 +35,7 @@ BepInEx/plugins/LwfEconomyGraph.dll を消す
 
      https://github.com/KiyonakaNata/lwf-economy-graph
 
-Lazy Witch's Factory ver 0.33.0 / BepInEx 5.4.23.5 で確認
+Lazy Witch's Factory ver 0.34.1 / BepInEx 5.4.23.5 で確認
 非公式のMOD、公式のサポート対象外
 
 
@@ -75,5 +75,5 @@ Usage, settings, bug reports
      https://github.com/KiyonakaNata/lwf-economy-graph
      (written in Japanese and English)
 
-Tested with Lazy Witch's Factory ver 0.33.0 / BepInEx 5.4.23.5
+Tested with Lazy Witch's Factory ver 0.34.1 / BepInEx 5.4.23.5
 Unofficial mod, not supported by the developer

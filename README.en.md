@@ -13,7 +13,7 @@ Look back at past runs of **Lazy Witch's Factory** from the office's `Business L
 ## Business Log
 
 - Opens from `Business Log` in the office
-- A feature of this mod — the game's own `Business Log` is not implemented (as of ver 0.33.0)
+- A feature of this mod — the game's own `Business Log` is not implemented (as of ver 0.34.1)
 - Set to stop working when the game implements its own
 
 ![List of runs](img/en/log-list.png)
@@ -184,7 +184,7 @@ The toolbar and the game's own Statistics tabs stay in sync
 
 | | |
 |---|---|
-| Lazy Witch's Factory | Tested on **ver 0.33.0** |
+| Lazy Witch's Factory | Tested on **ver 0.34.1** |
 | BepInEx | checked with **5.4.23.5** (any 5.4.x should do) |
 
 If a game update stops it from working, that is the end of this mod's life — remove it

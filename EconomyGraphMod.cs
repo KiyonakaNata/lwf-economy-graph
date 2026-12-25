@@ -144,7 +144,7 @@ namespace LwfEconomyGraph
     {
         internal const string PluginGuid = "kiyonakanata.lwfeconomygraph";
         internal const string PluginName = "LWF Economy Graph";
-        internal const string PluginVersion = "2.1.0";
+        internal const string PluginVersion = "2.1.1";
 
         private static readonly Color ShadowColor = new Color(0f, 0f, 0f, 0.9f);
 
@@ -2382,12 +2382,13 @@ namespace LwfEconomyGraph
         /// <summary>
         /// 杖の契約の収入は魔法のワンド（アイテム Wand）の絵で出す。
         /// 契約カードの絵は背景ごと描かれていて、切り出すと他のアイコンから浮いた。
-        /// 溶解液は薬品だけ、ファイアーボールは燃料だけを出すので、同じ絵でも同じグラフに並ばない
+        /// 溶解液は薬品だけ、ファイアーボールは燃料だけ、燻製は食品だけを出すので、同じ絵でも同じグラフに並ばない
         /// </summary>
         private static readonly Dictionary<string, string> SourceIconAlias = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             { "WandDestroyGetChemical", "Wand" },
-            { "WandDestroyGetFuel", "Wand" }
+            { "WandDestroyGetFuel", "Wand" },
+            { "WandDestroyGetGrocery", "Wand" }
         };
 
         /// <summary>

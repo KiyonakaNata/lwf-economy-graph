@@ -7,7 +7,7 @@
 
 ## Business Log
 
-- A feature of this mod — the game's own `Business Log` is not implemented (as of ver 0.33.0)
+- A feature of this mod — the game's own `Business Log` is not implemented (as of ver 0.34.1)
 - Set to stop working when the game implements its own
 
 ![List of runs](https://raw.githubusercontent.com/KiyonakaNata/lwf-economy-graph/main/img/en/log-list.png)

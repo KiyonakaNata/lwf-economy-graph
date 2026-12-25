@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1 — 2026-12-25
+
+- Added support for Beelzebub (game v0.34)
+
 ## 2.1.0 — 2026-11-24
 
 - Added: Business Log — missions from mission mods (LWF Lady Gehenna's Exploits - Mission Pack) show as `[MOD] mission name`
